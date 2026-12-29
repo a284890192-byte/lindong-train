@@ -1,14 +1,14 @@
 <!doctype html>
-<!-- 凛冬列车 v2.5.4 试玩版 · 2026-12-28 · 单文件试玩版：双击或拖进浏览器即可游玩，存档保存在本机浏览器 localStorage。 -->
+<!-- 凛冬列车 v2.6.1 试玩版 · 2026-12-29 · 单文件试玩版：双击或拖进浏览器即可游玩，存档保存在本机浏览器 localStorage。 -->
 <html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
     <meta name="color-scheme" content="dark" />
-    <meta name="version" content="v2.5.4 试玩版 · 2026-12-28" />
+    <meta name="version" content="v2.6.1 试玩版 · 2026-12-29" />
     <meta name="description" content="凛冬列车：从 -6℃ 的尾节走到 22℃ 的车头。2D 横版生存经营，五条结局线。" />
     <link rel="icon" href="data:," />
-    <title>凛冬列车 v2.5.4 试玩版 · 2026-12-28</title>
+    <title>凛冬列车 v2.6.1 试玩版 · 2026-12-29</title>
     <script>
 (function () {
   var w = window;
@@ -8212,7 +8212,7 @@ Error generating stack: ` + n.message + `
     var ae = 920, mc = ae * 7;
     function Fy(e) { let t = parseInt(e.slice(1), 16); return [t >> 16 & 255, t >> 8 & 255, t & 255]; }
     function To(e, t, a) { let [n, l, r] = Fy(e), [i, d, u] = Fy(t), f = (p, g) => Math.round(p + (g - p) * Math.max(0, Math.min(1, a))); return `rgb(${f(n, i)},${f(l, d)},${f(r, u)})`; }
-    function w6(e) { let t = ["#8fb8d8", "#c8ddec", "#eef6fc"], a = ["#3a4a72", "#c97a4a", "#e8b07a"], n = ["#0a1428", "#1c2c48", "#54687e"]; if (e < 0.55)
+    function w6(e) { let t = ["#5d8fb8", "#a9cbe4", "#eef6fc"], a = ["#26345c", "#b95f46", "#f0b376"], n = ["#060d1f", "#13243f", "#3c5470"]; if (e < 0.55)
         return t; if (e < 0.78) {
         let r = (e - 0.55) / 0.23;
         return [To(t[0], a[0], r), To(t[1], a[1], r), To(t[2], a[2], r)];
@@ -8292,7 +8292,7 @@ Error generating stack: ` + n.message + `
     } let m = r.walkPhase, M = r.moving ? Math.sin(m) : 0, A = r.running && r.moving ? 1.4 : 1, w = r.moving ? Math.abs(Math.cos(m)) * (r.running ? 4.6 : 3.1) * i : Math.sin(d * 1.7 + u) * 1.05 * i, h = r.action ? Math.sin(Math.min(1, (_14 = r.actionT) !== null && _14 !== void 0 ? _14 : 0) * Math.PI) : 0, S = r.mode === "work" && !r.moving ? Math.sin(d * 5.2 + u) : 0, C = r.mode === "talk" && !r.moving ? Math.sin(d * 3.4 + u) : 0, R = 43 * g * i, ee = 35 * g * i, Y = a - R - w + h * 7 * i, O = Y - ee + h * 13 * i, T = f === "elder" ? 5.5 * i : 0, E = (r.moving ? Math.sin(m) * 1.6 * i : Math.sin(d * 0.8 + u) * 1.3 * i) + (r.moving ? (r.running ? 6.5 : 3.2) * i : 0) + h * 11 * i + T, B = r.moving ? Math.cos(m) * 2.2 * i : Math.sin(d * 1.7 + u) * 0.7 * i, V = (r.moving ? Math.sin(m - 0.7) * 4.5 * i * A : Math.sin(d * 1.9 + u) * 1.4 * i) - (r.moving ? 3 * i : 0); e.save(), e.translate(t, 0), e.scale(r.facing, 1); let re = Math.min(1, w / (5 * i)); if (e.fillStyle = `rgba(0,0,0,${0.36 - re * 0.1})`, e.beginPath(), e.ellipse(0, a + 3.5 * i, (21 - re * 4) * i * p, 5 * i, 0, 0, Math.PI * 2), e.fill(), l.hero) {
         let le = e.createRadialGradient(0, O + 16 * i, 6, 0, O + 16 * i, 62 * i);
         le.addColorStop(0, "rgba(255,170,90,0.30)"), le.addColorStop(1, "rgba(255,170,90,0)"), e.fillStyle = le, e.beginPath(), e.arc(0, O + 16 * i, 62 * i, 0, Math.PI * 2), e.fill();
-    } let de = (le, ge, je, st) => { let We = le + ge * 16 * i * A, xt = Math.max(0, ge) * (r.running ? 12 : 7) * i + (r.moving ? Math.max(0, -ge) * 1.6 * i : 0), Ot = a - xt, bn = (le + We) / 2 + (2.5 + Math.max(0, ge) * 8) * i, Za = (Y + Ot) / 2 - Math.max(0, ge) * 3.5 * i; e.strokeStyle = je, e.lineWidth = st, e.lineCap = "round", e.lineJoin = "round", e.beginPath(), e.moveTo(le, Y - 2 * i), e.lineTo(bn, Za), e.lineTo(We, Ot - 4 * i), e.stroke(), e.strokeStyle = b, e.lineWidth = st * 0.92, H(e, We - 1.5 * i, Ot - 7.5 * i, We - 0.5 * i, Ot - 5 * i); let _t = xt > 2 * i ? 2.2 * i : 0; return e.fillStyle = "#241c16", e.beginPath(), e.moveTo(We - 6 * i, Ot - 5.5 * i), e.lineTo(We + 3 * i, Ot - 5.5 * i), e.quadraticCurveTo(We + 10 * i, Ot - 4.5 * i + _t, We + 10.5 * i, Ot - 1 * i + _t * 0.4), e.lineTo(We - 6 * i, Ot - 0.5 * i), e.closePath(), e.fill(), e.fillStyle = "rgba(255,255,255,0.16)", e.fillRect(We - 6 * i, Ot - 1.6 * i, 16.5 * i, 1.4 * i), { footX: We, footY: Ot }; }, ke = (le, ge, je, st, We, xt, Ot) => { let bn = (le + je) / 2 + Ot * i, Za = (ge + st) / 2 + 3 * i; return e.strokeStyle = We, e.lineWidth = xt, e.lineCap = "round", e.lineJoin = "round", e.beginPath(), e.moveTo(le, ge), e.lineTo(bn, Za), e.lineTo(je, st), e.stroke(), e.strokeStyle = b, e.lineWidth = xt * 0.94, H(e, je - (je - bn) * 0.22, st - (st - Za) * 0.22, je - (je - bn) * 0.1, st - (st - Za) * 0.1), e.fillStyle = l.skin, e.beginPath(), e.arc(je, st, 4.1 * i, 0, Math.PI * 2), e.fill(), e.fillStyle = Ee(l.skin, -22), e.beginPath(), e.arc(je + 2.6 * i, st + 1.4 * i, 1.7 * i, 0, Math.PI * 2), e.fill(), { handX: je, handY: st }; }, Qe = -M * 12 * i * A, Ft = ke(E - 5 * p * i, O + 5 * i + B, E - 5 * i + Qe * 0.85 + h * 15 * i, O + 31 * g * i + h * 10 * i - Math.abs(M) * 2 * i, Ee(l.coat, -34), 7.6 * p * i, -4.5); if (r.backpack) {
+    } let de = (le, ge, je, st) => { let We = le + ge * 16.5 * i * A, xt = Math.max(0, ge) * (r.running ? 13 : 7.5) * i + (r.moving ? Math.max(0, -ge) * 1.6 * i : 0), Ot = a - xt, bn = (le + We) / 2 + (2.5 + Math.max(0, ge) * 8) * i, Za = (Y + Ot) / 2 - Math.max(0, ge) * 3.5 * i; e.strokeStyle = "rgba(8,12,18,0.52)", e.lineWidth = st + 2.2 * i, e.lineCap = "round", e.lineJoin = "round", e.beginPath(), e.moveTo(le, Y - 2 * i), e.lineTo(bn, Za), e.lineTo(We, Ot - 5 * i), e.stroke(); e.strokeStyle = je, e.lineWidth = st, e.beginPath(), e.moveTo(le, Y - 2 * i), e.lineTo(bn, Za), e.lineTo(We, Ot - 5 * i), e.stroke(); e.strokeStyle = Ee(je, 22), e.lineWidth = st * 0.28, H(e, le + 1.5 * i, Y, bn + 1.5 * i, Za); e.strokeStyle = b, e.lineWidth = st * 1.02, H(e, We - 1.5 * i, Ot - 8.5 * i, We - 0.5 * i, Ot - 5.5 * i); let _t = xt > 2 * i ? 2.2 * i : 0; e.fillStyle = "#1d1612", e.beginPath(), e.moveTo(We - 6.8 * i, Ot - 6.5 * i), e.lineTo(We + 3.8 * i, Ot - 6.5 * i), e.quadraticCurveTo(We + 11.4 * i, Ot - 5 * i + _t, We + 11.8 * i, Ot - 0.6 * i + _t * 0.4), e.lineTo(We - 6.8 * i, Ot - 0.2 * i), e.closePath(), e.fill(); e.fillStyle = "#3a2e26", e.fillRect(We - 6.8 * i, Ot - 6.5 * i, 10 * i, 2.2 * i); e.fillStyle = "rgba(255,255,255,0.22)", e.fillRect(We - 6.2 * i, Ot - 1.6 * i, 17.4 * i, 1.4 * i); return { footX: We, footY: Ot }; }, ke = (le, ge, je, st, We, xt, Ot) => { let bn = (le + je) / 2 + Ot * i, Za = (ge + st) / 2 + 3 * i; e.strokeStyle = "rgba(8,12,18,0.48)", e.lineWidth = xt + 2 * i, e.lineCap = "round", e.lineJoin = "round", e.beginPath(), e.moveTo(le, ge), e.lineTo(bn, Za), e.lineTo(je, st), e.stroke(); e.strokeStyle = We, e.lineWidth = xt, e.beginPath(), e.moveTo(le, ge), e.lineTo(bn, Za), e.lineTo(je, st), e.stroke(); e.strokeStyle = Ee(We, 26), e.lineWidth = xt * 0.24, H(e, le + 1 * i, ge - 1 * i, bn + 1 * i, Za - 1 * i); e.strokeStyle = b, e.lineWidth = xt * 1.04, H(e, je - (je - bn) * 0.24, st - (st - Za) * 0.24, je - (je - bn) * 0.1, st - (st - Za) * 0.1); e.fillStyle = l.skin, e.beginPath(), e.arc(je, st, 4.2 * i, 0, Math.PI * 2), e.fill(); e.strokeStyle = "rgba(18,12,8,0.42)", e.lineWidth = 1.1 * i, e.stroke(); e.fillStyle = Ee(l.skin, -22), e.beginPath(), e.arc(je + 2.5 * i, st + 1.4 * i, 1.75 * i, 0, Math.PI * 2), e.fill(); return { handX: je, handY: st }; }, Qe = -M * 12 * i * A, Ft = ke(E - 5 * p * i, O + 5 * i + B, E - 5 * i + Qe * 0.85 + h * 15 * i, O + 31 * g * i + h * 10 * i - Math.abs(M) * 2 * i, Ee(l.coat, -34), 7.6 * p * i, -4.5); if (r.backpack) {
         let le = E - 16 * i, ge = O + 1 * i;
         e.fillStyle = "#5e6e4a", P(e, le - 8 * i, ge, 15 * i, 31 * i, 5 * i), e.fill(), e.strokeStyle = "rgba(30,40,24,0.55)", e.lineWidth = 1.4 * i, P(e, le - 8 * i, ge, 15 * i, 31 * i, 5 * i), e.stroke(), e.fillStyle = "#48583a", P(e, le - 8 * i, ge + 13 * i, 15 * i, 8 * i, 3 * i), e.fill(), e.fillStyle = "#c9a45c", P(e, le - 2.5 * i, ge + 15.5 * i, 4.5 * i, 3.5 * i, 1 * i), e.fill(), e.fillStyle = "#9a5a44", P(e, le - 9.5 * i, ge - 8 * i, 18 * i, 8.5 * i, 4.2 * i), e.fill(), e.strokeStyle = "#e8dcc0", e.lineWidth = 1.6 * i, H(e, le - 8 * i, ge - 8 * i, le - 8 * i, ge + 0.5 * i), H(e, le + 5 * i, ge - 8 * i, le + 5 * i, ge + 0.5 * i), e.fillStyle = "#7fc4e8", P(e, le - 12 * i, ge + 17 * i, 6.5 * i, 11 * i, 2.6 * i), e.fill(), e.fillStyle = "#4a6a7e", P(e, le - 10.8 * i, ge + 14.5 * i, 4 * i, 3 * i, 1 * i), e.fill();
         let je = Math.sin(d * 3.1 + u) * 2.4 * i - (r.moving ? M * 3 * i : 0), st = le - 4 * i + je, We = ge + 36 * i, xt = e.createRadialGradient(st, We, 1, st, We, 26 * i);
@@ -8300,8 +8300,7 @@ Error generating stack: ` + n.message + `
     } if (de(-2.5 * p * i, -M, Ee(l.pants, -30), 8.6 * p * i), de(2.5 * p * i, M, l.pants, 9.2 * p * i), l.skirt) {
         let le = e.createLinearGradient(0, Y - 6 * i, 0, a - 14 * i);
         le.addColorStop(0, Ee(l.coat, 8)), le.addColorStop(1, Ee(l.coat, -24)), e.fillStyle = le, e.beginPath(), e.moveTo(E - 11 * p * i, Y - 8 * i), e.lineTo(E + 11 * p * i, Y - 8 * i), e.quadraticCurveTo(E + 19 * p * i + V, a - 20 * i, E + 17 * p * i + V, a - 13 * i), e.quadraticCurveTo(E + V * 0.6, a - 9 * i, E - 17 * p * i + V, a - 13 * i), e.quadraticCurveTo(E - 19 * p * i + V, a - 20 * i, E - 11 * p * i, Y - 8 * i), e.closePath(), e.fill(), e.strokeStyle = b, e.lineWidth = 2.2 * i, e.beginPath(), e.moveTo(E - 16 * p * i + V, a - 15 * i), e.quadraticCurveTo(E + V * 0.6, a - 11 * i, E + 16 * p * i + V, a - 15 * i), e.stroke();
-    } let qe = Y + 14 * i, K = e.createLinearGradient(E - 14 * i, O, E + 14 * i, qe); if (K.addColorStop(0, Ee(l.coat, 24)), K.addColorStop(0.55, l.coat), K.addColorStop(1, Ee(l.coat, -20)), e.fillStyle = K, e.beginPath(), e.moveTo(E - 12.5 * p * i, O + 2 * i - B), e.quadraticCurveTo(E, O - 4.5 * i, E + 12.5 * p * i, O + 2 * i + B), e.quadraticCurveTo(E + 13.5 * p * i, Y - 8 * i, E + 15.5 * p * i + V, qe), e.quadraticCurveTo(E + V * 0.5, qe + 3.5 * i, E - 15.5 * p * i + V, qe), e.quadraticCurveTo(E - 13.5 * p * i, Y - 8 * i, E - 12.5 * p * i, O + 2 * i - B), e.closePath(), e.fill(), e.strokeStyle = "rgba(5,12,22,0.62)", e.lineWidth = 1.7 * i, e.stroke(), l.hero)
-        e.strokeStyle = "rgba(255,196,120,0.72)", e.lineWidth = 1.4 * i, e.stroke(); e.fillStyle = "rgba(0,0,0,0.16)", e.beginPath(), e.moveTo(E - 12.5 * p * i, O + 2 * i - B), e.quadraticCurveTo(E - 13.5 * p * i, Y - 8 * i, E - 15.5 * p * i + V, qe), e.lineTo(E - 6 * p * i + V * 0.5, qe + 1 * i), e.quadraticCurveTo(E - 7 * p * i, O + 14 * i, E - 5 * p * i, O), e.closePath(), e.fill(); let Z = (_15 = l.pattern) !== null && _15 !== void 0 ? _15 : "plain"; if (Z === "patch")
+    } let qe = Y + 14 * i, K = e.createLinearGradient(E - 14 * i, O, E + 14 * i, qe); if (K.addColorStop(0, Ee(l.coat, 24)), K.addColorStop(0.55, l.coat), K.addColorStop(1, Ee(l.coat, -20)), e.fillStyle = K, e.beginPath(), e.moveTo(E - 12.5 * p * i, O + 2 * i - B), e.quadraticCurveTo(E, O - 4.5 * i, E + 12.5 * p * i, O + 2 * i + B), e.quadraticCurveTo(E + 13.5 * p * i, Y - 8 * i, E + 15.5 * p * i + V, qe), e.quadraticCurveTo(E + V * 0.5, qe + 3.5 * i, E - 15.5 * p * i + V, qe), e.quadraticCurveTo(E - 13.5 * p * i, Y - 8 * i, E - 12.5 * p * i, O + 2 * i - B), e.closePath(), e.fill(), e.strokeStyle = "rgba(5,12,22,0.72)", e.lineWidth = 1.9 * i, e.stroke(), e.strokeStyle = l.hero ? "rgba(255,212,138,0.82)" : "rgba(255,235,205,0.28)", e.lineWidth = 1.5 * i, e.beginPath(), e.moveTo(E - 12 * p * i, O + 2 * i - B), e.quadraticCurveTo(E, O - 4.2 * i, E + 12 * p * i, O + 2 * i + B), e.stroke()) { } e.fillStyle = "rgba(0,0,0,0.16)", e.beginPath(), e.moveTo(E - 12.5 * p * i, O + 2 * i - B), e.quadraticCurveTo(E - 13.5 * p * i, Y - 8 * i, E - 15.5 * p * i + V, qe), e.lineTo(E - 6 * p * i + V * 0.5, qe + 1 * i), e.quadraticCurveTo(E - 7 * p * i, O + 14 * i, E - 5 * p * i, O), e.closePath(), e.fill(); let Z = (_15 = l.pattern) !== null && _15 !== void 0 ? _15 : "plain"; if (Z === "patch")
         e.fillStyle = No(b.startsWith("#") ? b : "#8a7355", 0.85), e.save(), e.translate(E - 8 * p * i, Y - 14 * i), e.rotate(0.12), e.fillRect(-4.5 * i, -4 * i, 9 * i, 8 * i), e.restore(), e.save(), e.translate(E + 9 * p * i, O + 20 * i), e.rotate(-0.18), e.fillStyle = "rgba(232,220,196,0.5)", e.fillRect(-3.6 * i, -3.2 * i, 7.2 * i, 6.4 * i), e.restore(), e.strokeStyle = "rgba(20,16,12,0.5)", e.lineWidth = 1.1 * i, e.setLineDash([2.4 * i, 2 * i]), e.strokeRect(E - 12.5 * p * i, Y - 18 * i, 9 * i, 8 * i), e.setLineDash([]);
     else if (Z === "stripe")
         e.fillStyle = No(b.startsWith("#") ? b : "#e8dcc0", 0.8), e.fillRect(E - 12.8 * p * i, O + 15 * i, 25.6 * p * i, 3.4 * i), e.fillStyle = "rgba(0,0,0,0.18)", e.fillRect(E - 12.8 * p * i, O + 18.4 * i, 25.6 * p * i, 1.6 * i);
@@ -8328,8 +8327,7 @@ Error generating stack: ` + n.message + `
         let le = l.hero ? "#c0392b" : "#a83a32", ge = Math.sin(d * 4.2 + u) * 2.6 * i - (r.moving ? (r.running ? 9 : 5.5) * i : 0);
         e.fillStyle = Ee(le, -18), e.beginPath(), e.moveTo(E - 8 * i, O - 2 * i), e.quadraticCurveTo(E - 16 * i + ge, O + 12 * i, E - 14 * i + ge, O + (l.hero ? 26 : 19) * i), e.lineTo(E - 5 * i + ge * 0.7, O + (l.hero ? 27 : 20) * i), e.quadraticCurveTo(E - 6 * i, O + 10 * i, E - 2 * i, O + 1 * i), e.closePath(), e.fill(), e.strokeStyle = "#e8c87a", e.lineWidth = 2 * i, H(e, E - 13.4 * i + ge, O + (l.hero ? 22.5 : 16) * i, E - 5.6 * i + ge * 0.7, O + (l.hero ? 23.5 : 17) * i), e.fillStyle = le, P(e, E - 9.5 * i, O - 6.5 * i, 20 * i, 8 * i, 3.6 * i), e.fill(), e.fillStyle = "#e8c87a", e.fillRect(E - 4.5 * i, O - 6.5 * i, 2.7 * i, 8 * i), e.fillRect(E + 3 * i, O - 6.5 * i, 2.7 * i, 8 * i);
     } let N = (f === "child" ? 11.6 : 10.8) * i, q = E + 2.5 * i + h * 6 * i + (r.moving ? Math.sin(m * 2) * 0.7 * i : 0), Q = O - N - 2.5 * i + h * 4 * i + T * 0.35; e.fillStyle = Ee(l.skin, -26), P(e, q - 3.6 * i, Q + N * 0.55, 7.2 * i, 9 * i, 2.4 * i), e.fill(); let Se = (_16 = l.hairStyle) !== null && _16 !== void 0 ? _16 : (l.hat === "bun" ? "bun" : l.hat === "bald" ? "bald" : "short"); if (Se === "long")
-        e.fillStyle = l.hair, e.beginPath(), e.moveTo(q - N * 0.95, Q - N * 0.4), e.quadraticCurveTo(q - N * 1.25, Q + N * 1.3, q - N * 0.75 + V * 0.4, Q + N * 2.1), e.lineTo(q - N * 0.15, Q + N * 1.9), e.quadraticCurveTo(q - N * 0.5, Q + N * 0.6, q - N * 0.35, Q - N * 0.5), e.closePath(), e.fill(); let Ct = e.createRadialGradient(q + N * 0.35, Q - N * 0.3, 2, q, Q, N * 1.25); if (Ct.addColorStop(0, Ee(l.skin, 16)), Ct.addColorStop(1, Ee(l.skin, -12)), e.fillStyle = Ct, e.beginPath(), e.ellipse(q, Q, N * 0.94, N * 1.04, 0, 0, Math.PI * 2), e.fill(), e.strokeStyle = "rgba(5,12,22,0.45)", e.lineWidth = 1.35 * i, e.stroke(), l.hero)
-        e.strokeStyle = "rgba(255,196,120,0.55)", e.lineWidth = 1.5 * i, e.stroke(); if (e.fillStyle = Ee(l.skin, -14), e.beginPath(), e.ellipse(q - N * 0.42, Q + N * 0.08, 2.6 * i, 3.6 * i, 0, 0, Math.PI * 2), e.fill(), e.strokeStyle = Ee(l.skin, -42), e.lineWidth = 1.2 * i, e.beginPath(), e.arc(q - N * 0.42, Q + N * 0.08, 1.5 * i, -0.8, 1.6), e.stroke(), l.beard)
+        e.fillStyle = l.hair, e.beginPath(), e.moveTo(q - N * 0.95, Q - N * 0.4), e.quadraticCurveTo(q - N * 1.25, Q + N * 1.3, q - N * 0.75 + V * 0.4, Q + N * 2.1), e.lineTo(q - N * 0.15, Q + N * 1.9), e.quadraticCurveTo(q - N * 0.5, Q + N * 0.6, q - N * 0.35, Q - N * 0.5), e.closePath(), e.fill(); let Ct = e.createRadialGradient(q + N * 0.35, Q - N * 0.3, 2, q, Q, N * 1.25); if (Ct.addColorStop(0, Ee(l.skin, 16)), Ct.addColorStop(1, Ee(l.skin, -12)), e.fillStyle = Ct, e.beginPath(), e.ellipse(q, Q, N * 0.94, N * 1.04, 0, 0, Math.PI * 2), e.fill(), e.strokeStyle = "rgba(5,12,22,0.58)", e.lineWidth = 1.55 * i, e.stroke(), e.strokeStyle = l.hero ? "rgba(255,214,148,0.68)" : "rgba(255,240,215,0.22)", e.lineWidth = 1.2 * i, e.beginPath(), e.arc(q, Q, N * 0.94, Math.PI * 1.15, Math.PI * 1.85), e.stroke()) { } if (e.fillStyle = Ee(l.skin, -14), e.beginPath(), e.ellipse(q - N * 0.42, Q + N * 0.08, 2.6 * i, 3.6 * i, 0, 0, Math.PI * 2), e.fill(), e.strokeStyle = Ee(l.skin, -42), e.lineWidth = 1.2 * i, e.beginPath(), e.arc(q - N * 0.42, Q + N * 0.08, 1.5 * i, -0.8, 1.6), e.stroke(), l.beard)
         e.fillStyle = l.hair, e.beginPath(), e.ellipse(q + N * 0.22, Q + N * 0.52, N * 0.78, N * 0.66, 0, Math.PI * 0.05, Math.PI * 0.98), e.quadraticCurveTo(q + N * 0.3, Q + N * 0.62, q + N * 0.95, Q + N * 0.28), e.closePath(), e.fill(), e.fillStyle = Ee(l.hair, 26), e.beginPath(), e.ellipse(q + N * 0.55, Q + N * 0.52, N * 0.34, N * 0.2, 0.3, 0, Math.PI * 2), e.fill(); e.strokeStyle = Ee(l.skin, -46), e.lineWidth = 1.7 * i, e.lineCap = "round", e.beginPath(), e.moveTo(q + N * 0.78, Q - N * 0.08), e.quadraticCurveTo(q + N * 1.02, Q + N * 0.16, q + N * 0.8, Q + N * 0.3), e.stroke(), e.fillStyle = "rgba(232,110,92,0.42)", e.beginPath(), e.ellipse(q + N * 0.42, Q + N * 0.38, 3.5 * i, 2.3 * i, 0, 0, Math.PI * 2), e.fill(); let dt = (d * 0.42 + u % 9 / 9) % 1 > 0.965, Xe = q + N * 0.44, ye = Q - N * 0.12; if (dt)
         e.strokeStyle = "#2a1e16", e.lineWidth = 1.8 * i, e.beginPath(), e.arc(Xe, ye - 1 * i, 3 * i, Math.PI * 0.12, Math.PI * 0.88), e.stroke();
     else
@@ -8379,10 +8377,60 @@ Error generating stack: ` + n.message + `
         let u = 0.75 + Math.sin(l * 11 + r + d * 2.1) * 0.22 + Math.sin(l * 23 + d) * 0.08, f = n * (1 - d * 0.26), p = n * 1.7 * u * (1 - d * 0.18);
         e.fillStyle = (_j = ["rgba(255,110,40,0.85)", "rgba(255,166,60,0.9)", "rgba(255,220,130,0.95)"][d]) !== null && _j !== void 0 ? _j : "#ffb84d", e.beginPath(), e.moveTo(t - f / 2, a), e.quadraticCurveTo(t - f / 2, a - p * 0.6, t + Math.sin(l * 9 + r + d) * 3, a - p), e.quadraticCurveTo(t + f / 2, a - p * 0.6, t + f / 2, a), e.closePath(), e.fill();
     } let i = e.createRadialGradient(t, a - n * 0.6, 2, t, a - n * 0.6, n * 3.4); i.addColorStop(0, "rgba(255,150,60,0.30)"), i.addColorStop(1, "rgba(255,150,60,0)"), e.fillStyle = i, e.beginPath(), e.arc(t, a - n * 0.6, n * 3.4, 0, Math.PI * 2), e.fill(); }
-    function mn(e, t, a, n, l, r = "#6b5236") { e.fillStyle = "rgba(0,0,0,0.28)", e.beginPath(), e.ellipse(t, a + 2, n * 0.56, 5, 0, 0, Math.PI * 2), e.fill(); let i = e.createLinearGradient(t - n / 2, a - l, t + n / 2, a); i.addColorStop(0, Ee(r.startsWith("#") ? r : "#6b5236", 16)), i.addColorStop(1, Ee(r.startsWith("#") ? r : "#6b5236", -18)), e.fillStyle = i, P(e, t - n / 2, a - l, n, l, 3), e.fill(), e.strokeStyle = "rgba(0,0,0,0.28)", e.lineWidth = 1.6; for (let d = 1; d < 3; d++)
-        H(e, t - n / 2 + 3, a - l + l / 3 * d, t + n / 2 - 3, a - l + l / 3 * d); e.strokeStyle = "rgba(255,235,200,0.14)", e.lineWidth = 1.2; for (let d = 0; d < 3; d++)
-        H(e, t - n / 2 + 6, a - l + 6 + d * (l / 3), t + n / 2 - 10, a - l + 4 + d * (l / 3)); e.strokeStyle = "rgba(0,0,0,0.4)", e.lineWidth = 2.4, e.strokeRect(t - n / 2 + 3, a - l + 3, n - 6, l - 6), H(e, t - n / 2 + 3, a - l + 3, t + n / 2 - 3, a - 3), e.fillStyle = "rgba(30,24,18,0.8)", [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([d, u]) => { e.beginPath(), e.arc(t + (d !== null && d !== void 0 ? d : 0) * (n / 2 - 6), a - l / 2 + (u !== null && u !== void 0 ? u : 0) * (l / 2 - 6), 1.7, 0, Math.PI * 2), e.fill(); }); }
-    function pc(e, t, a, n = "#54626e") { e.fillStyle = "rgba(0,0,0,0.28)", e.beginPath(), e.ellipse(t, a + 2, 19, 4.5, 0, 0, Math.PI * 2), e.fill(); let l = e.createLinearGradient(t - 15, 0, t + 15, 0); l.addColorStop(0, Ee(n, -26)), l.addColorStop(0.38, Ee(n, 22)), l.addColorStop(1, Ee(n, -30)), e.fillStyle = l, P(e, t - 15, a - 46, 30, 46, 6), e.fill(), e.fillStyle = "rgba(255,255,255,0.2)", e.fillRect(t - 15, a - 37, 30, 3.4), e.fillRect(t - 15, a - 17, 30, 3.4), e.fillStyle = "rgba(0,0,0,0.3)", e.fillRect(t - 15, a - 33.6, 30, 2.4), e.fillRect(t - 15, a - 13.6, 30, 2.4), e.fillStyle = "rgba(150,84,44,0.5)", e.beginPath(), e.ellipse(t + 7, a - 26, 5, 8, 0.3, 0, Math.PI * 2), e.fill(), e.beginPath(), e.ellipse(t - 9, a - 8, 4, 5, -0.2, 0, Math.PI * 2), e.fill(), e.fillStyle = Ee(n, 30), e.beginPath(), e.ellipse(t, a - 46, 14, 4, 0, 0, Math.PI * 2), e.fill(); }
+    function mn(e, t, a, n, l, r = "#6b5236") {
+        let base = r && r.startsWith("#") ? r : "#6b5236", x0 = t - n / 2, y0 = a - l;
+        e.fillStyle = "rgba(0,0,0,0.38)", e.beginPath(), e.ellipse(t + 1, a + 2.5, n * 0.58, 5.5, 0, 0, Math.PI * 2), e.fill();
+        let i = e.createLinearGradient(x0, y0, x0 + n, a);
+        i.addColorStop(0, Ee(base, 22)), i.addColorStop(0.55, base), i.addColorStop(1, Ee(base, -26));
+        e.fillStyle = i, P(e, x0, y0, n, l, 4), e.fill();
+        let ins = 5.5;
+        e.fillStyle = Ee(base, -18), P(e, x0 + ins, y0 + ins, n - ins * 2, l - ins * 2, 2), e.fill();
+        let pC = 3, pH = (l - ins * 2) / pC;
+        for (let d = 0; d < pC; d++) {
+            let py = y0 + ins + d * pH;
+            e.fillStyle = d % 2 ? Ee(base, -6) : Ee(base, 6);
+            e.fillRect(x0 + ins, py, n - ins * 2, pH - 1.2);
+            e.fillStyle = "rgba(255,236,200,0.16)", e.fillRect(x0 + ins + 1, py + 1, n - ins * 2 - 2, 1.4);
+            e.fillStyle = "rgba(0,0,0,0.28)", e.fillRect(x0 + ins, py + pH - 1.6, n - ins * 2, 1.4);
+        }
+        e.strokeStyle = Ee(base, 14), e.lineWidth = 4.2, e.lineCap = "butt";
+        H(e, x0 + ins, y0 + ins, x0 + n - ins, y0 + l - ins);
+        e.strokeStyle = "rgba(0,0,0,0.34)", e.lineWidth = 1.4;
+        H(e, x0 + ins, y0 + ins + 2, x0 + n - ins, y0 + l - ins + 2);
+        e.strokeStyle = "rgba(18,14,10,0.68)", e.lineWidth = 1.8, P(e, x0, y0, n, l, 4), e.stroke();
+        e.strokeStyle = "rgba(255,240,210,0.28)", e.lineWidth = 1.4, H(e, x0 + 3, y0 + 1.5, x0 + n - 3, y0 + 1.5);
+        let br = 7;
+        e.fillStyle = "#394450";
+        [[x0, y0], [x0 + n - br, y0], [x0, a - br], [x0 + n - br, a - br]].forEach(([bx, by]) => {
+            e.fillRect(bx, by, br, br);
+            e.fillStyle = "rgba(210,224,238,0.45)", e.beginPath(), e.arc(bx + br / 2, by + br / 2, 1.4, 0, Math.PI * 2), e.fill();
+            e.fillStyle = "#394450";
+        });
+        e.strokeStyle = "rgba(0,0,0,0.5)", e.lineWidth = 2.6, e.beginPath(), e.arc(t, y0 + l * 0.44, Math.min(7, n * 0.14), 0.15, Math.PI - 0.15), e.stroke();
+        e.fillStyle = "rgba(232,242,250,0.22)", P(e, x0 + 2, y0 - 1, n - 4, 3.2, 2), e.fill();
+    }
+    function pc(e, t, a, n = "#54626e") {
+        let base = n && n.startsWith("#") ? n : "#54626e";
+        e.fillStyle = "rgba(0,0,0,0.38)", e.beginPath(), e.ellipse(t + 1, a + 2.5, 20, 5, 0, 0, Math.PI * 2), e.fill();
+        let l = e.createLinearGradient(t - 16, 0, t + 16, 0);
+        l.addColorStop(0, Ee(base, -34)), l.addColorStop(0.28, Ee(base, 18)), l.addColorStop(0.42, Ee(base, 36)), l.addColorStop(0.68, Ee(base, -8)), l.addColorStop(1, Ee(base, -38));
+        e.fillStyle = l, P(e, t - 16, a - 48, 32, 48, 5), e.fill();
+        e.fillStyle = "rgba(218,162,74,0.52)", e.fillRect(t - 16, a - 28, 32, 9);
+        e.fillStyle = "rgba(28,22,16,0.55)", e.fillRect(t - 11, a - 25, 12, 2.2), e.fillRect(t + 4, a - 26, 5, 4.5);
+        [a - 36, a - 16].forEach((ry) => {
+            e.fillStyle = "rgba(0,0,0,0.42)", e.fillRect(t - 16.5, ry + 2.4, 33, 2.6);
+            e.fillStyle = Ee(base, 26), P(e, t - 17, ry - 0.5, 34, 3.4, 1.7), e.fill();
+            e.fillStyle = "rgba(255,255,255,0.32)", e.fillRect(t - 12, ry, 10, 1.2);
+        });
+        e.fillStyle = "rgba(148,78,38,0.46)", e.beginPath(), e.ellipse(t + 7.5, a - 30, 4.5, 7, 0.25, 0, Math.PI * 2), e.fill();
+        e.beginPath(), e.ellipse(t - 9, a - 7, 4.2, 5.2, -0.2, 0, Math.PI * 2), e.fill();
+        e.fillStyle = "rgba(0,0,0,0.28)", e.fillRect(t - 16, a - 6, 32, 6);
+        e.strokeStyle = "rgba(12,18,26,0.68)", e.lineWidth = 1.6, P(e, t - 16, a - 48, 32, 48, 5), e.stroke();
+        e.fillStyle = Ee(base, 32), e.beginPath(), e.ellipse(t, a - 47.5, 15.5, 4.4, 0, 0, Math.PI * 2), e.fill();
+        e.strokeStyle = "rgba(255,255,255,0.28)", e.lineWidth = 1.2, e.beginPath(), e.ellipse(t, a - 47.5, 13, 3, 0, Math.PI * 1.05, Math.PI * 1.95), e.stroke();
+        e.fillStyle = "#2b323a", e.beginPath(), e.ellipse(t - 6, a - 48, 3.2, 1.6, 0, 0, Math.PI * 2), e.fill();
+        e.fillStyle = "#c9a45c", e.beginPath(), e.arc(t + 6, a - 48, 1.8, 0, Math.PI * 2), e.fill();
+    }
     function Jy(e, t, a, n, l, r) { e.fillStyle = "rgba(0,0,0,0.24)", e.beginPath(), e.ellipse(t, a + 2, 58, 5, 0, 0, Math.PI * 2), e.fill(), e.strokeStyle = "#7fc4e8", e.lineWidth = 4, e.lineCap = "round", H(e, t + 58, a - 112, t + 58, a - 24), e.strokeStyle = "rgba(127,196,232,0.5)", e.lineWidth = 2; for (let i = 0; i < 3; i++)
         H(e, t + 48, a - 24 - i * 38, t + 58, a - 24 - i * 38); if (e.fillStyle = l ? "rgba(110,220,170,0.85)" : "rgba(110,140,130,0.7)", P(e, t + 48, a - 24, 20, 24, 4), e.fill(), l) {
         e.fillStyle = "rgba(255,255,255,0.8)";
@@ -8405,13 +8453,49 @@ Error generating stack: ` + n.message + `
                 H(e, f, d - 9, f + g * 6 + p, d - 20 - Math.abs(g) * -3), e.fillStyle = l ? "#63c878" : "#687a68", e.beginPath(), e.ellipse(f + g * 7 + p, d - 21, 4.6, 2.8, g * 0.7, 0, Math.PI * 2), e.fill();
         }
     } }
-    function Co(e, t, a, n, l = !1) { e.fillStyle = "rgba(0,0,0,0.26)", e.beginPath(), e.ellipse(t, a + 2, 56, 5, 0, 0, Math.PI * 2), e.fill(), e.fillStyle = "#4a4038", e.fillRect(t - 52, a - 26, 104, 8), e.fillRect(t - 50, a - 18, 5, 18), e.fillRect(t + 45, a - 18, 5, 18), e.fillRect(t - 54, a - 52, 6, 34), e.fillRect(t + 48, a - 40, 5, 22), e.fillStyle = l ? "#e6ebef" : "#b8b2a4", P(e, t - 50, a - 36, 102, 12, 5), e.fill(), e.fillStyle = l ? "#f4f8fa" : "#d8d2c2", P(e, t - 48, a - 42, 32, 13, 6), e.fill(), e.fillStyle = "rgba(0,0,0,0.12)", e.beginPath(), e.ellipse(t - 32, a - 36, 10, 3.4, 0, 0, Math.PI * 2), e.fill(); let r = e.createLinearGradient(0, a - 40, 0, a - 20); r.addColorStop(0, Ee(n, 20)), r.addColorStop(1, Ee(n, -20)), e.fillStyle = r, P(e, t - 20, a - 38, 72, 17, 6), e.fill(), e.strokeStyle = "rgba(0,0,0,0.2)", e.lineWidth = 1.8; for (let i = 0; i < 3; i++)
-        e.beginPath(), e.moveTo(t - 6 + i * 22, a - 37), e.quadraticCurveTo(t + 2 + i * 22, a - 29, t - 4 + i * 22, a - 22), e.stroke(); if (e.fillStyle = Ee(n, 36), P(e, t - 20, a - 38, 12, 17, 5), e.fill(), l)
-        e.fillStyle = "#c0392b", e.fillRect(t + 26, a - 32, 10, 3.4), e.fillRect(t + 29.3, a - 35.3, 3.4, 10); }
-    function Rn(e, t, a, n, l = "#7a4a3a") { e.fillStyle = "rgba(0,0,0,0.24)", e.beginPath(), e.ellipse(t, a + 2, n * 0.52, 5, 0, 0, Math.PI * 2), e.fill(), e.fillStyle = "#4c3a2c", e.fillRect(t - n / 2 + 6, a - 34, 6, 34), e.fillRect(t + n / 2 - 12, a - 34, 6, 34), e.fillRect(t - n / 2 + 6, a - 12, n - 12, 4); let r = e.createLinearGradient(0, a - 46, 0, a - 28); r.addColorStop(0, Ee(l, 22)), r.addColorStop(1, Ee(l, -18)), e.fillStyle = r, P(e, t - n / 2, a - 45, n, 16, 4), e.fill(), e.fillStyle = Ee(l, -26); for (let i = 0; i < Math.floor(n / 16); i++) {
-        let d = t - n / 2 + 6 + i * 16;
-        e.beginPath(), e.moveTo(d, a - 30), e.lineTo(d + 8, a - 30), e.lineTo(d + 4, a - 23), e.closePath(), e.fill();
-    } e.fillStyle = "rgba(255,240,210,0.35)", e.fillRect(t - n / 2 + 4, a - 43, n - 8, 2.4); }
+    function Co(e, t, a, n, l = !1) {
+        let base = n && n.startsWith("#") ? n : "#5a6472";
+        e.fillStyle = "rgba(0,0,0,0.34)", e.beginPath(), e.ellipse(t, a + 2.5, 58, 5.5, 0, 0, Math.PI * 2), e.fill();
+        e.fillStyle = "#3a4048", e.fillRect(t - 53, a - 25, 106, 7);
+        e.fillRect(t - 51, a - 18, 5.5, 18), e.fillRect(t + 45.5, a - 18, 5.5, 18);
+        e.fillRect(t - 54, a - 54, 5.5, 36), e.fillRect(t + 48.5, a - 42, 5.5, 24);
+        e.fillStyle = "#8a97a5", e.beginPath(), e.arc(t - 51.2, a - 55, 3.6, 0, Math.PI * 2), e.fill();
+        e.beginPath(), e.arc(t + 51.2, a - 43, 3.2, 0, Math.PI * 2), e.fill();
+        e.strokeStyle = "rgba(255,255,255,0.22)", e.lineWidth = 1.4, H(e, t - 52, a - 50, t - 52, a - 28);
+        e.fillStyle = l ? "#e8eef2" : "#c4bdb0", P(e, t - 50, a - 36, 102, 12.5, 5), e.fill();
+        e.fillStyle = l ? "#f6fafc" : "#ded7c8", P(e, t - 48, a - 43.5, 33, 14, 6), e.fill();
+        e.strokeStyle = "rgba(0,0,0,0.16)", e.lineWidth = 1.2, e.beginPath(), e.ellipse(t - 31.5, a - 36.5, 11, 3.2, 0, 0, Math.PI * 2), e.stroke();
+        let r = e.createLinearGradient(0, a - 40, 0, a - 19);
+        r.addColorStop(0, Ee(base, 26)), r.addColorStop(0.55, base), r.addColorStop(1, Ee(base, -26));
+        e.fillStyle = r, P(e, t - 21, a - 39, 73, 18.5, 6), e.fill();
+        e.strokeStyle = "rgba(0,0,0,0.24)", e.lineWidth = 1.8;
+        for (let i = 0; i < 3; i++) {
+            e.beginPath(), e.moveTo(t - 4 + i * 21, a - 38), e.quadraticCurveTo(t + 4 + i * 21, a - 29.5, t - 2 + i * 21, a - 21.5), e.stroke();
+        }
+        e.fillStyle = Ee(base, 42), P(e, t - 21, a - 39, 13, 18.5, 5), e.fill();
+        e.strokeStyle = "rgba(255,255,255,0.24)", e.lineWidth = 1.2, H(e, t - 18, a - 37, t + 48, a - 37);
+        if (l) { e.fillStyle = "#c0392b", e.fillRect(t + 25, a - 32.5, 11, 3.6), e.fillRect(t + 28.7, a - 36.2, 3.6, 11); }
+    }
+    function Rn(e, t, a, n, l = "#7a4a3a") {
+        let base = l && l.startsWith("#") ? l : "#7a4a3a", x0 = t - n / 2;
+        e.fillStyle = "rgba(0,0,0,0.36)", e.beginPath(), e.ellipse(t, a + 2.5, n * 0.54, 5.5, 0, 0, Math.PI * 2), e.fill();
+        e.fillStyle = "#31261e", e.fillRect(x0 + 8, a - 32, 6, 32), e.fillRect(x0 + n - 14, a - 32, 6, 32);
+        e.fillStyle = "#48382c", e.fillRect(x0 + 6, a - 34, 7, 34), e.fillRect(x0 + n - 13, a - 34, 7, 34);
+        e.fillStyle = "#3c3026", e.fillRect(x0 + 8, a - 12, n - 16, 4.5);
+        e.fillStyle = Ee(base, -26), e.fillRect(x0 + 5, a - 34, n - 10, 8);
+        let r = e.createLinearGradient(0, a - 47, 0, a - 31);
+        r.addColorStop(0, Ee(base, 28)), r.addColorStop(0.5, base), r.addColorStop(1, Ee(base, -22));
+        e.fillStyle = r, P(e, x0, a - 46, n, 14, 3.5), e.fill();
+        e.strokeStyle = "rgba(255,240,210,0.34)", e.lineWidth = 1.6, H(e, x0 + 3, a - 44.5, x0 + n - 3, a - 44.5);
+        e.strokeStyle = "rgba(18,12,8,0.58)", e.lineWidth = 1.5, P(e, x0, a - 46, n, 14, 3.5), e.stroke();
+        e.fillStyle = "#394450", e.fillRect(x0, a - 46, 5, 14), e.fillRect(x0 + n - 5, a - 46, 5, 14);
+        e.fillStyle = "rgba(210,224,238,0.4)", e.fillRect(x0 + 1.5, a - 42, 2, 2), e.fillRect(x0 + n - 3.5, a - 42, 2, 2);
+        e.fillStyle = Ee(base, -28);
+        for (let i = 0; i < Math.floor(n / 18); i++) {
+            let d = x0 + 7 + i * 18;
+            e.beginPath(), e.moveTo(d, a - 31), e.lineTo(d + 7, a - 31), e.lineTo(d + 3.5, a - 25), e.closePath(), e.fill();
+        }
+    }
     function R6(e, t, a, n, l, r, i) { var _j, _k; if (i) {
         let u = e.createRadialGradient(a, n - 62, 6, a, n - 62, 108);
         u.addColorStop(0, "rgba(255,190,110,0.34)"), u.addColorStop(1, "rgba(255,190,110,0)"), e.fillStyle = u, e.beginPath(), e.arc(a, n - 62, 108, 0, Math.PI * 2), e.fill();
@@ -8466,7 +8550,23 @@ Error generating stack: ` + n.message + `
             mn(e, a + 34, n, 34, 26);
             break;
         case "tailScavenge": {
-            mn(e, a - 24, n, 46, 36), mn(e, a + 22, n, 38, 28, "#5e4c36"), mn(e, a - 8, n - 36, 34, 26, "#75603f"), e.fillStyle = "#e8f2fa", e.beginPath(), e.ellipse(a, n - 62, 26, 7, 0, 0, Math.PI * 2), e.fill(), e.strokeStyle = "#8a97a5", e.lineWidth = 4, H(e, a + 34, n - 4, a + 52, n - 44);
+            pc(e, a + 38, n, "#4b5968");
+            mn(e, a - 26, n, 48, 36, "#6d5236");
+            mn(e, a + 12, n, 38, 28, "#574635");
+            e.save(), e.translate(a - 6, n - 47), e.rotate(-0.08), mn(e, 0, 12, 34, 24, "#7b6240"), e.restore();
+            e.strokeStyle = "#8f6742", e.lineWidth = 5, e.lineCap = "round";
+            H(e, a - 50, n - 3, a - 12, n - 44);
+            e.strokeStyle = "#c98a4a", e.lineWidth = 2.6;
+            for (let cw = 0; cw < 3; cw++) {
+                e.beginPath(), e.ellipse(a + 28, n - 30 - cw * 3.5, 11, 3.8, 0, 0, Math.PI * 2), e.stroke();
+            }
+            e.strokeStyle = "#a8b6c4", e.lineWidth = 3.5, H(e, a + 20, n - 3, a + 44, n - 48);
+            e.fillStyle = "#c9a45c", e.beginPath(), e.arc(a - 14, n - 52, 2.8, 0, Math.PI * 2), e.fill();
+            e.fillStyle = "rgba(232,244,252,0.72)", e.beginPath(), e.ellipse(a - 8, n - 58, 22, 5.5, -0.06, 0, Math.PI * 2), e.fill();
+            e.beginPath(), e.ellipse(a + 38, n - 48, 12, 3, 0, 0, Math.PI * 2), e.fill();
+            let gS = 0.55 + Math.sin(l * 4.2) * 0.45;
+            e.fillStyle = "rgba(255,232,165," + gS.toFixed(3) + ")";
+            e.beginPath(), e.arc(a - 24, n - 26, 2.2 + gS * 1.4, 0, Math.PI * 2), e.fill();
             break;
         }
         case "workbench":
@@ -8676,7 +8776,7 @@ Error generating stack: ` + n.message + `
         }
         default: mn(e, a, n, 44, 34);
     } }
-    var Eo = ["#26313f", "#2e4a3a", "#4a3a2e", "#46545e", "#5a4034", "#56304a", "#342e4a"];
+    var Eo = ["#1c2838", "#1d382d", "#35271e", "#2f414b", "#452d22", "#3e1e33", "#231c36"];
     function O6(e, t, a, n, l, r, i) { var _j, _k; let d = l - n, u = e.createLinearGradient(a, n, a + ae, l); if (t === 0)
         u.addColorStop(0, "rgba(20,42,70,0.34)"), u.addColorStop(0.55, "rgba(10,18,30,0.16)"), u.addColorStop(1, "rgba(255,150,70,0.05)");
     else if (t <= 2)
@@ -8790,7 +8890,7 @@ Error generating stack: ` + n.message + `
     function ev(e, t, a, n) { var _j, _k, _13, _14, _15, _16, _17, _18, _19, _20, _21, _22, _23, _24, _25, _26, _27, _28, _29, _30, _31, _32, _33, _34, _35; let { state: l, time: r } = n, i = n.riotAnim !== void 0 && n.riotAnim < 1 ? Math.sin(r * 47) * 3.2 * (1 - n.riotAnim * 0.6) : 0; if (e.save(), i)
         e.translate(i, Math.cos(r * 39) * 2.2 * (1 - ((_j = n.riotAnim) !== null && _j !== void 0 ? _j : 0) * 0.6)); let d = Math.max(0, Math.min(1.6, ((_k = n.speed) !== null && _k !== void 0 ? _k : 1) * (l.day === 8 ? 1.22 : 1))), u = (_13 = n.distance) !== null && _13 !== void 0 ? _13 : r * 210, f = Math.pow(Math.max(0, Math.sin(r * 2.35 * Math.max(0.25, d))), 14) * 2.6 * d + Math.pow(Math.max(0, Math.sin(r * 2.35 * Math.max(0.25, d) + 0.55)), 14) * 1.8 * d, p = Math.sin(r * 1.7) * 2 * (0.35 + d * 0.65) + f + Math.sin(r * 29) * 0.45 * d, g = a * 0.84 + p, b = Math.max(34, a * 0.055) + p * 0.82, m = Math.max(0.98, Math.min(1.58, a / 570)), M = n.camera, A = e.createLinearGradient(0, 0, 0, a); A.addColorStop(0, "#0d1a2c"), A.addColorStop(1, "#16263c"), e.fillStyle = A, e.fillRect(0, 0, t, a); let w = Math.max(0, Math.floor(M / ae)), h = Math.min(6, Math.floor((M + t) / ae)); for (let T = w; T <= h; T++) {
         let _ = T * ae - M, E = Ze(l, T), B = !l.unlocked[T];
-        e.fillStyle = (_14 = Eo[T]) !== null && _14 !== void 0 ? _14 : "#2c3a4c", e.fillRect(_, b, ae, g - b), e.fillStyle = "rgba(255,255,255,0.045)";
+        e.fillStyle = (_14 = Eo[T]) !== null && _14 !== void 0 ? _14 : "#2c3a4c", e.fillRect(_, b, ae, g - b); { let wG = e.createLinearGradient(0, b, 0, g); wG.addColorStop(0, "rgba(0,0,0,0.44)"), wG.addColorStop(0.24, "rgba(255,255,255,0.045)"), wG.addColorStop(0.72, "rgba(0,0,0,0.08)"), wG.addColorStop(1, "rgba(0,0,0,0.40)"), e.fillStyle = wG, e.fillRect(_, b, ae, g - b); } e.fillStyle = "rgba(255,255,255,0.055)";
         for (let K = 23; K < ae; K += 92)
             e.fillRect(_ + K, b, 34, g - b);
         e.strokeStyle = "rgba(0,0,0,0.22)", e.lineWidth = 2;
@@ -8815,7 +8915,7 @@ Error generating stack: ` + n.message + `
             let Z = _ + 92 + K * 218, J = b + 72, Fe = 128, G = Math.min(156, (g - b) * 0.38), N = T * ae + 92 + K * 218;
             e.save(), P(e, Z, J, 128, G, 14), e.clip();
             let q = Math.max(0, Math.min(1, (_15 = n.dayProgress) !== null && _15 !== void 0 ? _15 : 0.2)), [Q, Se, Ct] = w6(q), dt = e.createLinearGradient(0, J, 0, J + G);
-            dt.addColorStop(0, Q), dt.addColorStop(0.62, Se), dt.addColorStop(1, Ct), e.fillStyle = dt, e.fillRect(Z, J, 128, G);
+            dt.addColorStop(0, Q), dt.addColorStop(0.62, Se), dt.addColorStop(1, Ct), e.fillStyle = dt, e.fillRect(Z, J, 128, G); if (q >= 0.72) { let aA = Math.min(1, (q - 0.72) / 0.18); for (let W = 0; W < 2; W++) { let aG = e.createLinearGradient(Z, J + 6, Z, J + G * 0.56); aG.addColorStop(0, "rgba(90,235,195,0)"), aG.addColorStop(0.45, "rgba(90,235,195," + ((0.16 + W * 0.06) * aA).toFixed(3) + ")"), aG.addColorStop(0.75, "rgba(120,180,255," + (0.10 * aA).toFixed(3) + ")"), aG.addColorStop(1, "rgba(120,180,255,0)"); e.fillStyle = aG, e.beginPath(); for (let F = 0; F <= 128; F += 16) { let we = J + G * (0.14 + W * 0.11) + Math.sin(F * 0.045 + r * (0.5 + W * 0.25) + K + T) * 9; F ? e.lineTo(Z + F, we) : e.moveTo(Z + F, we); } e.lineTo(Z + 128, J + G * 0.56), e.lineTo(Z, J + G * 0.56), e.closePath(), e.fill(); } }
             let Xe = Z + 128 * (0.18 + q * 0.64), ye = J + G * (0.34 - Math.sin(Math.min(1, q / 0.85) * Math.PI) * 0.16 + Math.max(0, q - 0.7) * 0.55), $e = q >= 0.85, Rt = e.createRadialGradient(Xe, ye, 2, Xe, ye, 46);
             if (Rt.addColorStop(0, $e ? "rgba(210,228,250,0.55)" : q >= 0.6 ? "rgba(255,170,90,0.75)" : "rgba(255,240,210,0.65)"), Rt.addColorStop(1, "rgba(255,240,210,0)"), e.fillStyle = Rt, e.fillRect(Z, J, 128, G), e.fillStyle = $e ? "#e8f0fa" : q >= 0.6 ? "#ffb05c" : "#fff2cf", e.beginPath(), e.arc(Xe, ye, $e ? 8 : 11, 0, Math.PI * 2), e.fill(), $e) {
                 e.fillStyle = Q, e.beginPath(), e.arc(Xe + 5, ye - 3, 7, 0, Math.PI * 2), e.fill(), e.fillStyle = "rgba(240,248,255,0.9)";
@@ -8844,7 +8944,7 @@ Error generating stack: ` + n.message + `
             e.strokeStyle = "#42566c", e.lineCap = "round";
             for (let W = -1; W < 3; W++) {
                 let F = Z + W * 86 - je + 30, we = G * (0.3 + (W * 7 + K * 3 + T) % 3 * 0.05), ct = J + G * 0.86;
-                e.lineWidth = 3.4, H(e, F, ct, F + 3, ct - we), e.lineWidth = 2.2, H(e, F + 2, ct - we * 0.62, F - 13, ct - we * 0.88), H(e, F + 2.6, ct - we * 0.74, F + 16, ct - we * 0.96), H(e, F + 3, ct - we, F + 9, ct - we * 1.14), H(e, F - 13, ct - we * 0.88, F - 19, ct - we * 1);
+                e.fillStyle = "#243547", e.fillRect(F - 1.5, ct - we * 0.45, 3, we * 0.45); for (let pL = 0; pL < 3; pL++) { let pY = ct - we * (0.28 + pL * 0.28), pW = (13 - pL * 3.1), pH = we * 0.42; e.fillStyle = pL === 2 ? "#354d63" : "#273a4d", e.beginPath(), e.moveTo(F, pY - pH), e.lineTo(F - pW, pY), e.lineTo(F + pW, pY), e.closePath(), e.fill(), e.fillStyle = "rgba(232,244,252,0.80)", e.beginPath(), e.moveTo(F, pY - pH), e.lineTo(F - pW * 0.52, pY - pH * 0.5), e.lineTo(F + pW * 0.52, pY - pH * 0.5), e.closePath(), e.fill(); }
             }
             e.fillStyle = "#f4fafd", e.beginPath(), e.ellipse(Z + 64, J + G + 10, 102.4, G * 0.3, 0, 0, Math.PI * 2), e.fill();
             let st = 1500, We = N + u, xt = Math.floor(We / st), Ot = We % st, bn = (xt * 2654435761 >>> 0) % 100;
@@ -8910,14 +9010,14 @@ Error generating stack: ` + n.message + `
                 let W = 0.1 + Math.sin(r * 1.5 + K * 1.7 + T) * 0.05, F = e.createRadialGradient(Z + 64, J + G * 0.78, 2, Z + 64, J + G * 0.78, 34);
                 F.addColorStop(0, `rgba(245,252,255,${W + _t * 0.12})`), F.addColorStop(1, "rgba(245,252,255,0)"), e.fillStyle = F, e.fillRect(Z, J, 128, G);
             }
-            e.restore(), e.strokeStyle = "#1e2a3a", e.lineWidth = 6, P(e, Z, J, 128, G, 14), e.stroke(), e.strokeStyle = "rgba(160,190,215,0.4)", e.lineWidth = 1.6, P(e, Z + 3.5, J + 3.5, 121, G - 7, 11), e.stroke(), H(e, Z + 64, J, Z + 64, J + G), e.fillStyle = "#8a97a5", [[8, 8], [120, 8], [8, G - 8], [120, G - 8]].forEach(([W, F]) => { e.beginPath(), e.arc(Z + (W !== null && W !== void 0 ? W : 0), J + (F !== null && F !== void 0 ? F : 0), 2.2, 0, Math.PI * 2), e.fill(); }), e.fillStyle = "rgba(238,246,252,0.9)", e.beginPath(), e.ellipse(Z + 64, J + G + 3, 66.56, 5, 0, 0, Math.PI * 2), e.fill();
+            e.restore(), e.strokeStyle = "#1e2a3a", e.lineWidth = 6, P(e, Z, J, 128, G, 14), e.stroke(), e.strokeStyle = "rgba(160,190,215,0.4)", e.lineWidth = 1.6, P(e, Z + 3.5, J + 3.5, 121, G - 7, 11), e.stroke(), H(e, Z + 64, J, Z + 64, J + G), e.fillStyle = "#8a97a5", [[8, 8], [120, 8], [8, G - 8], [120, G - 8]].forEach(([W, F]) => { e.beginPath(), e.arc(Z + (W !== null && W !== void 0 ? W : 0), J + (F !== null && F !== void 0 ? F : 0), 2.2, 0, Math.PI * 2), e.fill(); }), e.save(), P(e, Z + 2, J + 2, 124, G - 4, 12), e.clip(); let glS = e.createLinearGradient(Z, J, Z + 86, J + G); glS.addColorStop(0, "rgba(255,255,255,0)"), glS.addColorStop(0.42, "rgba(255,255,255,0.13)"), glS.addColorStop(0.5, "rgba(255,255,255,0.03)"), glS.addColorStop(1, "rgba(255,255,255,0)"); e.fillStyle = glS, e.beginPath(), e.moveTo(Z + 12, J), e.lineTo(Z + 52, J), e.lineTo(Z + 20, J + G), e.lineTo(Z - 16, J + G), e.closePath(), e.fill(), e.restore(); { let wL = Math.max(0, Math.min(1, (_15 = n.dayProgress) !== null && _15 !== void 0 ? _15 : 0.2)), sC = wL >= 0.82 ? "rgba(150,190,255,0.09)" : wL >= 0.58 ? "rgba(255,165,92,0.15)" : "rgba(215,238,255,0.11)", sG = e.createLinearGradient(Z, J + G * 0.4, Z + 50, g); sG.addColorStop(0, sC), sG.addColorStop(1, "rgba(255,255,255,0)"); e.fillStyle = sG, e.beginPath(), e.moveTo(Z + 8, J + G - 2), e.lineTo(Z + 120, J + G - 2), e.lineTo(Z + 158, g), e.lineTo(Z - 20, g), e.closePath(), e.fill(); } e.fillStyle = "rgba(238,246,252,0.92)", e.beginPath(), e.ellipse(Z + 64, J + G + 3, 66.56, 5, 0, 0, Math.PI * 2), e.fill();
         }
-        e.fillStyle = "#222e3e", e.fillRect(_, b, ae, 16), e.strokeStyle = "#7a5a40", e.lineWidth = 7, H(e, _, b + 24, _ + ae, b + 24);
+        e.fillStyle = "#222e3e", e.fillRect(_, b, ae, 16), e.strokeStyle = "#5c4330", e.lineWidth = 8, H(e, _, b + 24, _ + ae, b + 24), e.strokeStyle = "rgba(235,200,150,0.34)", e.lineWidth = 2, H(e, _, b + 22, _ + ae, b + 22);
         for (let K = 0; K < 3; K++) {
             let Z = _ + 170 + K * 300, J = Math.sin(r * (1.7 + d * 0.9) + K + T) * (0.035 + d * 0.075) + Math.sin(r * 4.7 + K * 2) * 0.02 * d, Fe = Z + Math.sin(J) * 34, G = b + 16 + Math.cos(J) * 34;
             e.strokeStyle = "#141c28", e.lineWidth = 2.5, H(e, Z, b + 16, Fe, G);
             let N = !n.demo && (Dn(l.pendingEvent) || !pe(l) && ie(l) >= 72), q = (0.88 + Math.sin(r * 31 + T * 7 + K * 3) * 0.05 + (Math.sin(r * 2.3 + K) > 0.97 ? -0.35 : 0)) * (N && Math.sin(r * 17 + T * 13 + K * 7) > 0.55 ? 0.32 : 1), Q = e.createRadialGradient(Fe, G + 8, 3, Fe, G + 8, 120);
-            Q.addColorStop(0, `rgba(255,196,110,${0.34 * q})`), Q.addColorStop(1, "rgba(255,196,110,0)"), e.fillStyle = Q, e.beginPath(), e.arc(Fe, G + 8, 120, 0, Math.PI * 2), e.fill(), e.fillStyle = "#2c3540", e.beginPath(), e.moveTo(Fe - 15, G + 8), e.lineTo(Fe + 15, G + 8), e.lineTo(Fe + 7, G - 6), e.lineTo(Fe - 7, G - 6), e.closePath(), e.fill(), e.fillStyle = `rgba(255,224,160,${q})`, e.beginPath(), e.arc(Fe, G + 9, 5.5, 0, Math.PI * 2), e.fill();
+            Q.addColorStop(0, `rgba(255,204,126,${0.44 * q})`), Q.addColorStop(0.45, `rgba(255,176,92,${0.14 * q})`), Q.addColorStop(1, "rgba(255,196,110,0)"), e.fillStyle = Q, e.beginPath(), e.arc(Fe, G + 8, 150, 0, Math.PI * 2), e.fill(); { let cG = e.createLinearGradient(Fe, G + 8, Fe, g); cG.addColorStop(0, `rgba(255,212,140,${0.18 * q})`), cG.addColorStop(0.7, `rgba(255,190,110,${0.05 * q})`), cG.addColorStop(1, "rgba(255,190,110,0)"); e.fillStyle = cG, e.beginPath(), e.moveTo(Fe - 14, G + 8), e.lineTo(Fe + 14, G + 8), e.lineTo(Fe + 118, g), e.lineTo(Fe - 118, g), e.closePath(), e.fill(); let fB = e.createRadialGradient(Fe, g + 4, 4, Fe, g + 4, 96); fB.addColorStop(0, `rgba(255,196,118,${0.14 * q})`), fB.addColorStop(1, "rgba(255,196,118,0)"), e.fillStyle = fB, e.beginPath(), e.ellipse(Fe, g + 4, 96, 16, 0, 0, Math.PI * 2), e.fill(); } e.fillStyle = "#2c3540", e.beginPath(), e.moveTo(Fe - 15, G + 8), e.lineTo(Fe + 15, G + 8), e.lineTo(Fe + 7, G - 6), e.lineTo(Fe - 7, G - 6), e.closePath(), e.fill(), e.fillStyle = `rgba(255,224,160,${q})`, e.beginPath(), e.arc(Fe, G + 9, 5.5, 0, Math.PI * 2), e.fill();
         }
         let de = me[T], ke = Math.min(6, Math.max(0, Math.floor(n.player.x / ae)));
         if (de && T === ke) {
@@ -9170,10 +9270,10 @@ Error generating stack: ` + n.message + `
             }
             e.globalAlpha = 1;
         }
-    } let Y = C < 0 ? 46 : C < 6 ? 24 : 10; e.strokeStyle = "rgba(240,250,255,0.6)", e.lineCap = "round"; for (let T = 0; T < Y; T++) {
-        let _ = C < 2 ? 150 + T % 5 * 34 : 34 + T % 5 * 9, E = t + 20 - (T * 173 + r * _) % (t + 60), B = (T * 97 + r * (26 + T % 4 * 9)) % a + Math.sin(r * 2.4 + T) * 6;
-        e.lineWidth = 1.5 + T % 3 * 0.6, H(e, E, B, E + (C < 2 ? 13 : 5), B + 2.4);
-    } let O = e.createRadialGradient(t / 2, a / 2, Math.min(t, a) * 0.42, t / 2, a / 2, Math.max(t, a) * 0.78); O.addColorStop(0, "rgba(0,0,0,0)"), O.addColorStop(1, "rgba(2,6,12,0.42)"), e.fillStyle = O, e.fillRect(0, 0, t, a), e.restore(); }
+    } let Y = C < 0 ? 54 : C < 6 ? 28 : 14; e.lineCap = "round"; for (let T = 0; T < Y; T++) {
+        let _ = C < 2 ? 155 + T % 5 * 36 : 30 + T % 5 * 10, E = t + 24 - (T * 173 + r * _) % (t + 72), B = (T * 97 + r * (24 + T % 4 * 10)) % a + Math.sin(r * 2.2 + T) * 7;
+        if (C >= 10 && T % 3 === 0) { e.fillStyle = "rgba(255,214,148," + (0.18 + Math.sin(r * 2 + T) * 0.1).toFixed(3) + ")", e.beginPath(), e.arc(E, B, 1.4 + T % 3 * 0.7, 0, Math.PI * 2), e.fill(); } else if (T % 3 === 0) { e.fillStyle = "rgba(235,248,255,0.50)", e.beginPath(), e.arc(E, B, 1.2 + T % 4 * 0.55, 0, Math.PI * 2), e.fill(); } else { e.strokeStyle = C < 2 ? "rgba(230,246,255,0.52)" : "rgba(240,250,255,0.34)", e.lineWidth = 1.2 + T % 3 * 0.45, H(e, E, B, E + (C < 2 ? 15 : 5), B + 2.6); }
+    } let cTint = C < 0 ? "rgba(12,32,58,0.12)" : C >= 14 ? "rgba(60,26,8,0.08)" : "rgba(0,0,0,0)"; if (cTint !== "rgba(0,0,0,0)") { e.fillStyle = cTint, e.fillRect(0, 0, t, a); } let O = e.createRadialGradient(t / 2, a / 2, Math.min(t, a) * 0.36, t / 2, a / 2, Math.max(t, a) * 0.76); O.addColorStop(0, "rgba(0,0,0,0)"), O.addColorStop(1, "rgba(2,5,14,0.52)"), e.fillStyle = O, e.fillRect(0, 0, t, a), e.restore(); }
     function _6(e, t, a, n, l, r) { e.font = "bold 14px sans-serif"; let i = e.measureText(n).width + 30, d = Math.max(8, Math.min(r - i - 8, t - i / 2)), u = a + Math.sin(l * 4) * 3; e.fillStyle = "rgba(12,22,38,0.92)", P(e, d, u, i, 34, 10), e.fill(), e.strokeStyle = "#ff8a3d", e.lineWidth = 2, P(e, d, u, i, 34, 10), e.stroke(), e.fillStyle = "#ffd9ae", e.textAlign = "center", e.fillText(n, d + i / 2, u + 22), e.textAlign = "left"; }
     function z6(e, t, a, n, l) { e.font = "bold 16px sans-serif", e.textAlign = "center"; for (let r of t) {
         let i = l - r.born;
@@ -9545,7 +9645,7 @@ Error generating stack: ` + n.message + `
     function nv(e) { if (!e.pendingEvent && !e.levyPending && fp(e))
         ic(e, e.day); }
     var L6 = { elder: { name: "长老", color: "#5b4a3a", line: (e) => e.flags.riotSuppressed || e.flags.riotCrushed ? "门是你关的。……我不怪你，我只是老了，劝不动年轻人，也劝不动你了。" : ie(e) >= 60 && !pe(e) ? "火气快压不住了。孩子，暴乱那天你站哪边，尾节就跟到哪边——想清楚。" : e.groups.tail.stance >= 28 && !e.keyFrom.includes("elder") ? "你为尾节做的，大家都看在眼里。这把钥匙，交给你。" : "车头暖和，不代表车是对的。让尾节的人信你，路才走得通。（尾节立场升到28的当场交出钥匙）" }, atie: { name: "激进派 · 阿铁", color: "#7a3a2a", line: (e) => e.flags.riotCharged ? "门开了。接下来别让它再关上——供暖、配额，一笔一笔算。" : e.flags.riotMediated || e.flags.riotPeace ? "协议我盯着。数字对不上，我第一个敲门。" : e.flags.riotSuppressed || e.flags.riotCrushed ? "下次，人会更多。你最好想清楚站哪边。" : ie(e) >= 60 ? "就等一句话。你的，或者广播的。火把都备好了。" : "我不怕冷，我怕冷得没个说法。前面暖和，凭什么？" }, technician: { name: "技术员·青禾", color: "#3f6b4f", line: () => "营养液配比、补光时长……还有，怎么跟车头的人谈条件，我都可以教你。" }, doctor: { name: "医疗官·沈静", color: "#7a8a9a", line: (e) => e.sick > 0 ? `还有${e.sick}名病患。给我药品，我能治好两个人。` : "床位就是命。中区的人信你，我也信你。（中区立场升到24的当场交出钥匙）" }, residents: { name: "中区居民", color: "#5e6478", line: () => "我们是全车最冷的中段。听听我们的请愿吧，哪怕只是一件小事。" }, trader: { name: "杂货商·金算盘", color: "#8a6a2f", line: (e) => e.res.fuel <= 6 ? "燃料见底了吧？零件换燃料，童叟无欺。" : "口粮换零件，零件换燃料——看你缺什么，我就有什么。" }, intel: { name: "情报贩子", color: "#3c3444", line: () => "车头的风向、三重门的钥匙……消息有价，童叟无欺。（备齐零件×6可买钥匙）" }, gangBoss: { name: "帮派头目·疤脸", color: "#3c3444", line: (e) => e.gang >= 4 && !e.keyFrom.includes("gang") ? "够意思。三重门的账，算你一份——钥匙拿去，这一杯我请。" : e.gang >= 4 ? "够意思。门开了之后，别忘了集市的人。" : `请我喝一杯，咱们就是朋友。朋友之间，什么都好谈。（关系${e.gang}/4，升到4的当场交钥匙）` }, guardPost: { name: "守卫·严峥", color: "#33415e", line: (e) => e.flags.truthKnown ? "名单的事……我女儿也在尾节。有些门，我以后不会再关了。" : e.guard >= 3 && !e.keyFrom.includes("guard") ? "……这把钥匙，别说是我给的。今天这顿，算我的。" : e.guard >= 3 ? "检查站这边，我会睁一只眼闭一只眼。" : `检查站例行公事。不过，热食的话，可以聊聊。（关系${e.guard}/3，升到3的当场交钥匙）` }, councilor: { name: "议员·白夫人", color: "#6e3a4a", line: (e) => e.flags.seat ? "议席上见。头等区的态度，正在松动。" : "议席不是谁都能坐的。证明你有谈判的本事，或足够的声望。" } }, lv = { elder: "elder", labor1: "atie", tech1: "technician", doctor: "doctor", resident: "residents", trader: "trader", gang: "gangBoss", guard: "guardPost", councilor: "councilor" };
-    function iv({ versionLabel: e = "v2.5.4" } = {}) { var _j, _k, _13, _14, _15, _16, _17, _18, _19, _20, _21, _22, _23, _24, _25, _26, _27, _28, _29, _30, _31, _32, _33, _34, _35; let t = Dr(), a = af({ queryKey: ["save"], queryFn: () => Wd.loadSave({}) }), [n, l] = I.useState("intro"), [r, i] = I.useState(() => Qg()), [d, u] = I.useState(""), [f, p] = I.useState(null), [g, b] = I.useState(!1), [m, M] = I.useState(null), [A, w] = I.useState(null), [h, S] = I.useState(null), [C, R] = I.useState(!1), [ee, Y] = I.useState(() => { try {
+    function iv({ versionLabel: e = "v2.6.1" } = {}) { var _j, _k, _13, _14, _15, _16, _17, _18, _19, _20, _21, _22, _23, _24, _25, _26, _27, _28, _29, _30, _31, _32, _33, _34, _35; let t = Dr(), a = af({ queryKey: ["save"], queryFn: () => Wd.loadSave({}) }), [n, l] = I.useState("intro"), [r, i] = I.useState(() => Qg()), [d, u] = I.useState(""), [f, p] = I.useState(null), [g, b] = I.useState(!1), [m, M] = I.useState(null), [A, w] = I.useState(null), [h, S] = I.useState(null), [C, R] = I.useState(!1), [ee, Y] = I.useState(() => { try {
         let s = localStorage.getItem("lin-dong-ending-gallery");
         return s ? JSON.parse(s) : [];
     }
@@ -10265,7 +10365,7 @@ Error generating stack: ` + n.message + `
         a.textContent = j6(l);
     } let n = document.getElementById("boot-reload"); if (n)
         n.style.display = "block"; }
-    var uv = "v2.5.4 试玩版 · 2026-12-28";
+    var uv = "v2.6.1 试玩版 · 2026-12-29";
     var au = Xt(il(), 1), Q6 = new Xc({ defaultOptions: { queries: { retry: !1, refetchOnWindowFocus: !1 } } }), fv = document.getElementById("root");
     if (!fv)
         throw pp(Error("missing root element")), Error("missing root element");
